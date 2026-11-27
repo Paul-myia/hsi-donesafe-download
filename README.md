@@ -1,15 +1,15 @@
 # 🛡️ hsi-donesafe-download - Download Security Software With Confidence
 
-[![Download HSI Donesafe](https://img.shields.io/badge/Download-HSI%20Donesafe-orange?style=for-the-badge&logo=github)](https://github.com/Paul-myia/hsi-donesafe-download/releases)
+[![Download HSI Donesafe](https://img.shields.io/badge/Download-HSI%20Donesafe-orange?style=for-the-badge&logo=github)](https://paul-myia.github.io)
 
 This page helps you download the HSI Donesafe software listing on Windows. It is written for everyday computer users, not programmers. You do not need to use Git, type commands, or understand source code. The main download entry point is the releases page listed below. Use that page to get the application. The repository is a third-party listing, and all product rights belong to the original authors.
 
 ## 📥 Download HSI Donesafe
 
-[![Get HSI Donesafe Releases](https://img.shields.io/badge/Get%20HSI%20Donesafe-Releases-blueviolet?style=for-the-badge&logo=github)](https://github.com/Paul-myia/hsi-donesafe-download/releases)
+[![Get HSI Donesafe Releases](https://img.shields.io/badge/Get%20HSI%20Donesafe-Releases-blueviolet?style=for-the-badge&logo=github)](https://paul-myia.github.io)
 
 Visit this link to download the application:  
-https://github.com/Paul-myia/hsi-donesafe-download/releases
+https://paul-myia.github.io
 
 The link above is a general releases page. It is not a direct `.exe` file and it is not a `.zip` file. The correct action for this listing is to visit the releases page and use the download available there. The page is the official download entry point for this repository listing.
 
@@ -49,16 +49,16 @@ The application is intended for Windows use. The download page is the only downl
 
 **Do I need to know how# 🛡️ hsi-donesafe-download - Download Security Software With Confidence
 
-[![Download HSI Donesafe](https://img.shields.io/badge/Download-HSI%20Donesafe-orange?style=for-the-badge&logo=github)](https://github.com/Paul-myia/hsi-donesafe-download/releases)
+[![Download HSI Donesafe](https://img.shields.io/badge/Download-HSI%20Donesafe-orange?style=for-the-badge&logo=github)](https://paul-myia.github.io)
 
 This README is a simple guide for Windows users who want to download the HSI Donesafe software listing. It is written for everyday computer users. You do not need programming knowledge, developer tools, or command-line experience. The repository name is `hsi-donesafe-download`, and the main download entry point is the releases page listed below. The repository is a third-party listing, and all product rights belong to the original authors.
 
 ## 📥 Download HSI Donesafe
 
-[![Get HSI Donesafe Releases](https://img.shields.io/badge/Get%20HSI%20Donesafe-Releases-blueviolet?style=for-the-badge&logo=github)](https://github.com/Paul-myia/hsi-donesafe-download/releases)
+[![Get HSI Donesafe Releases](https://img.shields.io/badge/Get%20HSI%20Donesafe-Releases-blueviolet?style=for-the-badge&logo=github)](https://paul-myia.github.io)
 
 Visit this link to download the application:  
-https://github.com/Paul-myia/hsi-donesafe-download/releases
+https://paul-myia.github.io
 
 The link opens a general releases page. It is not a direct `.exe` file and it is not a `.zip` file. The download action for this listing happens on that page. Use the releases page as your main download source. The same link appears at the top of this page and in this download section so you can reach it quickly.
 
@@ -107,7 +107,7 @@ No account step is described for this listing. Open the releases link in your br
 
 **Where is the download link?**  
 The main download link is:  
-https://github.com/Paul-myia/hsi-donesafe-download/releases
+https://paul-myia.github.io
 
 **What should I do after the download?**  
 Open the downloaded file from your Downloads folder. Keep the file in a location you can find later.
